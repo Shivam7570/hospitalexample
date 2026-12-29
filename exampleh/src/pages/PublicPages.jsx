@@ -449,7 +449,7 @@ export function DoctorDetailPage() {
       <Section>
         <div className="x-profile">
           <div className="face">
-            <SmartImg src={getDoctorImage(doc)} alt={doc.name} pos="center top" fallbackIcon="user" />
+            <SmartImg src={getDoctorImage(doc)} alt={doc.name} pos="top center" fallbackIcon="user" />
           </div>
           <div>
             <div className="row">

@@ -160,7 +160,7 @@ export function Layout({ children }) {
             </div>
           </div>
           <div className="end">
-            <span>© 2026 {s.name} {s.type}. All Rights Reserved.</span>
+            <span>© 2026 {s.name} {s.type}. All rights reserved.</span>
             <span>
               <Link to="/privacy">Privacy Policy</Link> ·{' '}
               <Link to="/terms">Terms and Conditions</Link> ·{' '}

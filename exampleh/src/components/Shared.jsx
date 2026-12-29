@@ -88,7 +88,7 @@ export function DoctorCard({ doc }) {
   return (
     <article className="card h x-doc">
       <Link className="face" to={`/doctor/${doc.id}`} aria-label={doc.name}>
-        <SmartImg src={getDoctorImage(doc)} alt={doc.name} pos="center top" fallbackIcon="user" />
+        <SmartImg src={getDoctorImage(doc)} alt={doc.name} pos="top center" fallbackIcon="user" />
         <DocTag doc={doc} />
       </Link>
       <div className="body">
