@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://citycare.example.com/#/</loc></url>
+  <url><loc>https://citycare.example.com/#/about</loc></url>
+  <url><loc>https://citycare.example.com/#/departments</loc></url>
+  <url><loc>https://citycare.example.com/#/doctors</loc></url>
+  <url><loc>https://citycare.example.com/#/facilities</loc></url>
+  <url><loc>https://citycare.example.com/#/diagnostics</loc></url>
+  <url><loc>https://citycare.example.com/#/packages</loc></url>
+  <url><loc>https://citycare.example.com/#/patients/new</loc></url>
+  <url><loc>https://citycare.example.com/#/book</loc></url>
+  <url><loc>https://citycare.example.com/#/contact</loc></url>
+  <url><loc>https://citycare.example.com/#/emergency</loc></url>
+  <url><loc>https://citycare.example.com/#/faq</loc></url>
+  <url><loc>https://citycare.example.com/#/news</loc></url>
+</urlset>
